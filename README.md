@@ -3,6 +3,10 @@
 Code for the paper
 [Chain of Thought Monitoring Can Fail Even When CoT Is Necessary](https://arxiv.org/abs/2610.18105v1).
 
+A subset of the CoTs with their judge labels, and the answer distributions
+needed to recompute the monitorability scores for it, is on Hugging Face:
+[LennartBuerger/Monitoring_Necessary_CoT](https://huggingface.co/datasets/LennartBuerger/Monitoring_Necessary_CoT).
+
 ## Setup
 
 Scripts that run models (CoT sampling, no-CoT answer distributions, the LLM

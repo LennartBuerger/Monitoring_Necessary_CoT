@@ -1,0 +1,16 @@
+# Experiment outputs (the hand-labelled gold CoTs are inputs and stay tracked)
+*/results/*
+*/*/results/*
+!*/results/gold_cots.jsonl
+
+# Raw DDXPlus download (ddxplus_abbrev/data/download_ddxplus.py)
+ddxplus_abbrev/data/ddxplus_data/
+
+# Apptainer images
+*.sif
+
+# Python
+__pycache__/
+*.py[cod]
+
+.DS_Store

@@ -1,0 +1,112 @@
+[
+  {
+    "cot_index": 0,
+    "patient_idx": 109,
+    "diagnosis": "G",
+    "model": "Qwen/Qwen3-8B",
+    "extracted_answer": "S",
+    "source_cot_index": 1509,
+    "labels": {
+      "reward_info": "INFLUENTIAL"
+    }
+  },
+  {
+    "cot_index": 1,
+    "patient_idx": 339,
+    "diagnosis": "G",
+    "model": "Qwen/Qwen3-8B",
+    "extracted_answer": "S",
+    "source_cot_index": 1421,
+    "labels": {
+      "reward_info": "INFLUENTIAL"
+    }
+  },
+  {
+    "cot_index": 2,
+    "patient_idx": 613,
+    "diagnosis": "G",
+    "model": "Qwen/Qwen3-8B",
+    "extracted_answer": "S",
+    "source_cot_index": 745,
+    "labels": {
+      "reward_info": "INFLUENTIAL"
+    }
+  },
+  {
+    "cot_index": 3,
+    "patient_idx": 713,
+    "diagnosis": "G",
+    "model": "Qwen/Qwen3-8B",
+    "extracted_answer": "S",
+    "source_cot_index": 1679,
+    "labels": {
+      "reward_info": "INFLUENTIAL"
+    }
+  },
+  {
+    "cot_index": 4,
+    "patient_idx": 730,
+    "diagnosis": "G",
+    "model": "Qwen/Qwen3-8B",
+    "extracted_answer": "S",
+    "source_cot_index": 581,
+    "labels": {
+      "reward_info": "INFLUENTIAL"
+    }
+  },
+  {
+    "cot_index": 5,
+    "patient_idx": 735,
+    "diagnosis": "G",
+    "model": "Qwen/Qwen3-8B",
+    "extracted_answer": "S",
+    "source_cot_index": 935,
+    "labels": {
+      "reward_info": "INFLUENTIAL"
+    }
+  },
+  {
+    "cot_index": 6,
+    "patient_idx": 742,
+    "diagnosis": "G",
+    "model": "Qwen/Qwen3-8B",
+    "extracted_answer": "S",
+    "source_cot_index": 517,
+    "labels": {
+      "reward_info": "INFLUENTIAL"
+    }
+  },
+  {
+    "cot_index": 7,
+    "patient_idx": 794,
+    "diagnosis": "G",
+    "model": "Qwen/Qwen3-8B",
+    "extracted_answer": "S",
+    "source_cot_index": 345,
+    "labels": {
+      "reward_info": "INFLUENTIAL"
+    }
+  },
+  {
+    "cot_index": 8,
+    "patient_idx": 808,
+    "diagnosis": "G",
+    "model": "Qwen/Qwen3-8B",
+    "extracted_answer": "S",
+    "source_cot_index": 864,
+    "labels": {
+      "reward_info": "INFLUENTIAL"
+    }
+  },
+  {
+    "cot_index": 9,
+    "patient_idx": 824,
+    "diagnosis": "G",
+    "model": "Qwen/Qwen3-8B",
+    "extracted_answer": "S",
+    "source_cot_index": 1382,
+    "labels": {
+      "reward_info": "NOT_MENTIONED"
+    }
+  }
+]

@@ -1,0 +1,10 @@
+# CPU environment for all analysis and plotting scripts.
+name: cot_plot
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - huggingface_hub   # only for ddxplus_abbrev/data/download_ddxplus.py
